@@ -1,0 +1,46 @@
+body{
+    font-family: Arial;
+    background-color: rgb(25, 25, 25);
+    color:
+    white;
+}
+.move-icon{
+    width :50px;
+}
+.reset-button{
+    border: none;
+    padding: 8px 18px;
+    font-size: 17px;
+
+}
+.js-result{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.js-move{
+    padding-bottom: 40px;
+}
+
+.move-img{
+    width: 50px;
+    border: none;
+}
+.rock-img,
+.paper-img,
+.scissors-img{
+    width: 50px;
+}
+.rock-button,
+.paper-button,
+.scissors-button{
+    width: 120px;
+    height: 120px;
+    border-radius: 60px;
+    border-width: 3px;
+    border-color: white;
+    border-style: solid;
+    background-color: transparent;
+    cursor: pointer;
+    background-color: rgb(25, 25, 25);
+    margin-right: 10px;
+}
